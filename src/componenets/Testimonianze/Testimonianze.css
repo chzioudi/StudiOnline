@@ -1,0 +1,104 @@
+:root{
+  --colore1:#1d1f43;
+  --colore2:#f1a09e;
+  --colore3:#723b3c;
+  --colore4:#f5f5f5;
+}
+.Testimonianze{
+    margin: 80px 0;
+   padding: 0 80px;
+   position: relative;
+}
+.next-btn, .prev-btn{
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  width: 40px;
+  height: auto;
+  cursor: pointer;
+  color: var(--colore3);
+}
+.prev-btn{
+    right: auto;
+    left: 0;
+}
+.slider{
+    overflow: hidden;
+}
+.slider ul{
+    list-style-type: none;
+    display: flex;
+    width: 200%;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding: 2px;
+   
+}
+.slider ul li{
+    list-style: none;
+    width: 50%;
+    padding: 20px;
+   height: auto;
+}
+.slide{
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    padding: 30px;
+    border-radius: 10px;
+    color: var(--colore1);
+    list-style: 1.4;
+    font-size: 12px;
+}
+.slide img{
+    width: 85px;
+    height: 85px;
+    margin-right: 10px;
+    border-radius: 50%;
+    border:4px solid var(--colore3);
+    object-fit: cover;
+}
+.user-info{
+    display:flex;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+.user-info h3{
+    color: var(--colore3);
+    font-size: 24px;
+}
+.user-info  span{
+    font-size: 10px;
+}
+
+/*-------media quer-------*/
+
+@media screen and (max-width:768px) {
+    .Testimonianze{padding: 0 20px;}
+    .prev-btn, .next-btn{
+        padding: 10px;
+        width: 35px;
+    }
+    .Testimonianze  ul li {
+        padding: 10px ;
+    }
+    .slide{
+        padding: 10px;
+    }
+    .slide img{
+        width: 50px;
+        height: 50px;
+        border: 2px solid var(--colore3);
+    }
+    .user-info{
+        display: block;
+        font-size: 9px;
+
+    }
+    .user-info h3{
+        font-size: 15px;
+    }
+    .slide p{
+    font-size: 11px;
+    }
+}

@@ -1,0 +1,30 @@
+.campus{
+    margin: 85px auto;
+    width: 90%;
+    align-items: center;
+}
+.galleria{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+.galleria img{
+    display: block;
+    width: 23%;
+    border-radius: 10px;
+    height: 280px;
+}
+
+/*-----media query--------*/
+
+@media screen and (max-width:768px) {
+    .galleria{
+        flex-wrap: wrap;
+    }
+    .galleria img{
+        width: 48%;
+        margin-bottom: 20px;
+    }
+    
+}

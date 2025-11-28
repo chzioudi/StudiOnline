@@ -1,0 +1,50 @@
+:root{
+  --colore1:#1d1f43;
+  --colore2:#f1a09e;
+  --colore3:#723b3c;
+  --colore4:#f5f5f5;
+}
+.hero{
+    width: 100%;min-height: 100vh;
+    background: linear-gradient(#1d1f4386, #f19f9e92),
+      url('../../assets/hero.jpg') ;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      color: var(--colore4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+}
+.hero-text{
+    text-align: center;
+    max-width: 800px;
+}
+.hero-text h2{ font-size: 40px;
+font-weight: 600;}
+.hero-text h2 span{
+    color: var(--colore1);
+    font-weight: 700;
+    font-size: 50px;
+    text-shadow: 0px 1px 1px var(--colore4);
+}
+.hero-text p{
+    max-width: 700px;
+    margin: 10px auto 20px;
+    text-align: justify;
+    line-height: 1.4;
+}
+/**----------media query */
+
+@media screen and (max-width:768px){
+    .hero{padding: 100px 20px;}
+    .hero-text{max-width: 414px; margin: 30px 10px;}
+    .hero-text h2{font-size: 35px; font-weight: 500;}
+    .hero-text h2 span{ font-size: 40px;}
+}
+@media screen and (max-width:480px){
+    
+    .hero-text{max-width: 414px; margin: 30px 10px;}
+    .hero-text h2{font-size: 25px; font-weight: 500;}
+    .hero-text h2 span{ font-size: 30px;}
+}
